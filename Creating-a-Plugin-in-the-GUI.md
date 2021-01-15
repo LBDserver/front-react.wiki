@@ -1,1 +1,1 @@
-# Creating a Plugin in the GUI
+Creating a Plugin in the GUI
