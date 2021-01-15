@@ -42,8 +42,7 @@ currentProject (if not set: null)
     => id: the project id
     => graphs: an object where keys are given by the graphs' uris and values represent their metadata (JSON-LD) (see below for its default content)
     => documents: an object where the keys are given by the documents' uris and the values represent their metadata (JSON-LD) (see below for its default content)
-selection: the guid of the (single) object selected via the viewer) (if not set: null)
-querySelection: a list of guids of any elements that were retrieved programmatically and should be highlighted in the viewer
+selection: Array of guids selected either via the viewer or programmatically
 states: a state object for the plugins, to enable data storage and retrieval even when a plugin is not active (see below)
 ```
 By default, an LBDserver metadata graph contains the following relationships:
